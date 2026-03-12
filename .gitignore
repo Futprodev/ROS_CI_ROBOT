@@ -1,0 +1,101 @@
+# =========================
+
+# ROS2 / Colcon build files
+
+# =========================
+
+build/
+install/
+log/
+
+# Colcon cache
+
+.colcon/
+.colcon_install_layout
+
+# Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Egg info
+
+*.egg-info/
+.eggs/
+
+# pytest cache
+
+.pytest_cache/
+
+# flake8 cache
+
+.mypy_cache/
+.ruff_cache/
+
+# VSCode
+
+.vscode/
+
+# Linux temp files
+
+*~
+*.swp
+
+# Mac files
+
+.DS_Store
+
+# Environment files
+
+.env
+venv/
+.venv/
+
+# ROS generated setup files
+
+local_setup.*
+setup.*
+
+# Ignore compiled launch files
+
+*.cpython-*
+
+# Ignore logs
+
+*.log
+
+# Ignore symlinks created by colcon
+
+latest
+latest_build
+
+# Ignore test build artifacts
+
+coverage.xml
+htmlcov/
+
+# Ignore Gazebo temp files
+
+*.state
+*.db
+
+# =========================
+
+# KEEP IMPORTANT FILES
+
+# =========================
+
+# (these should remain tracked)
+
+!src/
+!src/ci_agent_robot/
+!src/ci_agent_robot/package.xml
+!src/ci_agent_robot/setup.py
+!src/ci_agent_robot/setup.cfg
+!src/ci_agent_robot/launch/
+!src/ci_agent_robot/config/
+!src/ci_agent_robot/urdf/
+!src/ci_agent_robot/worlds/
+!src/ci_agent_robot/ci_agent_robot/
