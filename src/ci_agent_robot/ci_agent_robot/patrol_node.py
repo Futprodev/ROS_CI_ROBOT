@@ -8,7 +8,7 @@ class PatrolNode(Node):
 
         self.declare_parameter('linear_speed', 0.7)
         self.declare_parameter('angular_speed', 0.7)
-        self.declare_parameter('forward_distance', 5)
+        self.declare_parameter('forward_distance', 0.5)
         self.declare_parameter('turn_duration', 0.7)
         self.declare_parameter('topic', '/cmd_vel')
 
@@ -18,7 +18,7 @@ class PatrolNode(Node):
         self.turn_duration = self.get_parameter('turn_duration').value
         topic = self.get_parameter('topic').value
         
-        self.publisher_ = self.create_publisher(Twist, topic, 10)
+        self.publisher_ = self.create_publisher(Twist, topic, 50)
 
         self.state = 'forward'
         self.state_start = self.get_clock().now()
