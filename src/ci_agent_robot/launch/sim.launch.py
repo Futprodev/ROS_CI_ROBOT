@@ -67,13 +67,14 @@ def generate_launch_description():
                 package='ros_gz_sim',
                 executable='create',
                 arguments=[
-                    '-file', '/ros2_ws/install/ci_agent_robot/share/ci_agent_robot/urdf/robot.urdf.xacro',
+                    '-file', urdf_path,
                     '-name', 'ci_agent_robot'
                 ],
                 output='screen'
             )
         ]
     )
+    
     # Bridge Gazebo topics to ROS 2
     bridge_node = TimerAction(
         period=4.0,
