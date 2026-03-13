@@ -67,7 +67,7 @@ def generate_launch_description():
                 package='ros_gz_sim',
                 executable='create',
                 arguments=[
-                    '-file', '/ros2_ws/install/ci_agent_robot/share/ci_agent_robot/urdf/robot.sdf',
+                    '-file', '/ros2_ws/install/ci_agent_robot/share/ci_agent_robot/urdf/robot.urdf.xacro',
                     '-name', 'ci_agent_robot'
                 ],
                 output='screen'
@@ -116,7 +116,7 @@ def generate_launch_description():
     ld.add_action(spawn_node)
     ld.add_action(bridge_node)
     ld.add_action(telem_node)
-    # ld.add_action(patrol_node)
+    ld.add_action(patrol_node)
 
     return ld
 
