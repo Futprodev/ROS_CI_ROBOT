@@ -6,7 +6,7 @@ class PatrolNode(Node):
     def __init__(self):
         super().__init__('patrol_node')
 
-        self.declare_parameter('linear_speed', 0.7)
+        self.declare_parameter('linear_speed', 0.6)
         self.declare_parameter('angular_speed', 0.7)
         self.declare_parameter('forward_distance', 0.2)
         self.declare_parameter('turn_duration', 0.7)
